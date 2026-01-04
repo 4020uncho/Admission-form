@@ -1,0 +1,16 @@
+# Ignore sensitive files
+db_connect.php
+.env
+
+# Ignore uploaded files (photos, etc.)
+uploads/*
+!uploads/.gitkeep  # Keeps the folder structure
+
+# Ignore logs and temp files
+*.log
+*.tmp
+*.bak
+
+# Ignore OS junk
+Thumbs.db
+.DS_Store
