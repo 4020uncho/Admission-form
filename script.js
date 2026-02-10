@@ -1,11 +1,11 @@
 // Lock select boxes after selection
-document.querySelectorAll('select.blank').forEach(select => {
-    select.addEventListener('change', function() {
-        if (this.value !== '') {
-            this.disabled = true;
-        }
-    });
-});
+// document.querySelectorAll('select.blank').forEach(select => {
+//     select.addEventListener('change', function() {
+//         if (this.value !== '') {
+//             this.disabled = true;
+//         }
+//     });
+// });
 
 // Photo upload preview
 const photoInput = document.getElementById("photoInput");
