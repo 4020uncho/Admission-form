@@ -5,14 +5,14 @@ A complete  project demonstrating online admission system for Central Campus of 
 # Motive
 As a student of the tribhivan university, the paperwork that follows on the every step , part of the academics is horrendous . This is just a small effort of a student who is a part of thousands of students facing the burden of academics and the academic beurocracy on the daily basis. Efforts are underway to integrate this onto the campus website but i recon this attemp would not bear the success ive hoping so as TU doesnt embrace the sudden changes in its laid system which has been the principle of its governing entirety. Even if it may not succed , let this be the demonstration that it can be done
 
-## 🚀 Features
+##  Features
 - Responsive admission form with file upload (student photo)
 - Secure admin login with hashed passwords
 - Admin dashboard showing all submissions with **photo previews**
 - Detailed student information including permanent/temporary address, BSc subjects, and more
 - Clean and organized code with proper security practices
 
-## 📸 Screenshots
+##  Screenshots
 
 ### Admission Form
 ![Admission Form](screenshots/form.png)
@@ -45,16 +45,16 @@ As a student of the tribhivan university, the paperwork that follows on the ever
 - Username: `admin`
 - Password: your strong password
 
-## 🔒 Security Notes
+## Security Notes
 - Real database credentials are ignored via `.gitignore`
 - Admin passwords are properly hashed
 - Use `db_connect.example.php` as template only
 
-## 👨‍💻 Author
+## Author
 unchohang limbu  
 GitHub: [@4020uncho](https://github.com/4020uncho)
 
-## 📄 License
+## License
 This project is licensed under the MIT License - see the [license](license) file for details.
 
 ---
